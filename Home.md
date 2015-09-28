@@ -17,3 +17,7 @@ As of Swift 1.2, you cannot convert Swift closures into C-function pointers, mea
 ### Known issues
 
 If an application has the privacy option “Use cellular data” turned off, the Reachability class still reports isReachable() to be true. There is currently no (non-private) API to detect this. If you need this feature, please raise file a bug report with Apple to get this fixed. See devforums thread for details: https://devforums.apple.com/message/1059332#1059332059332
+
+## Apps using Reachability.Swift
+
+https://github.com/ashleymills/Reachability.swift/wiki/Apps-using-Reachability.swift
