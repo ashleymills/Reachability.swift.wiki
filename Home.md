@@ -20,4 +20,4 @@ If an application has the privacy option “Use cellular data” turned off, the
 
 ## Apps using Reachability.Swift
 
-https://github.com/ashleymills/Reachability.swift/wiki/Apps-using-Reachability.swift
+[Here…](https://github.com/ashleymills/Reachability.swift/wiki/Apps-using-Reachability.swift)
