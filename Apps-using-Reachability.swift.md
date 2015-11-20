@@ -26,7 +26,3 @@ CaravanLevel is aimed primarily for Caravan, Motorhome and RV enthusiasts but wo
 We offer you a platform, where you can decide between two choices at a particular time. However if you are in a dilemma and are not able to make a judgement as to what is better, don’t freak out. Let your friends, family and followers help you to make the right choice.
 Our app lets you ask as well as respond to any questions asked by your friends or any user worldwide.
 
-## ![](http://a3.mzstatic.com/us/r30/Purple3/v4/9b/e0/8b/9be08b45-a2f6-8daa-88b3-7ec7e5bcded7/icon175x175.png)  **[Platinum Play Counter](https://itunes.apple.com/us/app/platinum-play-counter/id1037131444)** 
-
-Platinum Play Counter: Makes tracking youth football league minimum play counts a snap.
-
