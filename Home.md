@@ -8,7 +8,7 @@ Inspired by https://github.com/tonymillion/Reachability
 
 ### Swift 2.0
 
-Swift 2.0 now supports C-function pointers! Check out the [develop branch](https://github.com/ashleymills/Reachability.swift/tree/develop) for the Swift 2.0 version of Reachability.swift - this hasn't been tested yet, so please raise bugs for any issues with it.
+Swift 2.0 now supports C-function pointers!
 
 ### Swift 1.x
 
