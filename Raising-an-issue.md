@@ -12,7 +12,7 @@ Check through currently open AND closed issues. If the issue has already been ra
 If it won't compile, what error messages are you seeing? Include the code that's at fault - a screen shot might help here.
 
 ###It crashed
-If it crashed, include a stack-strace, and the code that's in error.
+If it crashed, include a stack-trace, and the code that's in error.
 
 ###Other stuff
 + What version of Reachability.Swift are you using?
