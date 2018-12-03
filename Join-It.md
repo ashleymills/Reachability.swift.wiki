@@ -1,0 +1,1 @@
+For kids in school - they can download the app and sign into their school, and then everybody in the school can talk to each other regardless of grade, with the included precautions.
